@@ -1,0 +1,98 @@
+[
+  {
+    "booking_id": 1,
+    "status": "active",
+    "created_at": "2025-08-21T21:02:17.193367",
+    "sum_total": 10000.0,
+    "positions": [
+      {
+        "id": "IKRA50",
+        "name": "Икра осетра",
+        "units": "50г",
+        "price": 5000.0,
+        "price_type": "fixed",
+        "qty": 2
+      }
+    ],
+    "date_sheet": "- 21.09.2025",
+    "phone": "+79999999999",
+    "username": null,
+    "name": "Vladislav",
+    "chat_id": 5104796809,
+    "source": "telegram"
+  },
+  {
+    "booking_id": 2,
+    "status": "active",
+    "created_at": "2025-08-21T21:05:27.539045",
+    "sum_total": 5000.0,
+    "positions": [
+      {
+        "id": "IKRA50",
+        "name": "Икра осетра",
+        "units": "50г",
+        "price": 5000.0,
+        "price_type": "fixed",
+        "qty": 1
+      }
+    ],
+    "date_sheet": "- 21.09.2025",
+    "phone": "+79999999999",
+    "username": null,
+    "name": "Vladislav",
+    "chat_id": 5104796809,
+    "source": "telegram"
+  },
+  {
+    "booking_id": 3,
+    "status": "active",
+    "created_at": "2025-08-21T21:07:36.442670",
+    "sum_total": 15000.0,
+    "positions": [
+      {
+        "id": "IKRA50",
+        "name": "Икра осетра",
+        "units": "50г",
+        "price": 5000.0,
+        "price_type": "fixed",
+        "qty": 3
+      }
+    ],
+    "date_sheet": "- 21.09.2025",
+    "phone": "+79999999999",
+    "username": null,
+    "name": "Vladislav",
+    "chat_id": 5104796809,
+    "source": "telegram"
+  },
+  {
+    "booking_id": 4,
+    "status": "active",
+    "created_at": "2025-08-21T21:14:27.884110",
+    "sum_total": 15000.0,
+    "positions": [
+      {
+        "id": "IKRA50",
+        "name": "Икра осетра",
+        "units": "50г",
+        "price": 5000.0,
+        "price_type": "fixed",
+        "qty": 3
+      },
+      {
+        "id": "Vobla500",
+        "name": "Вобла",
+        "units": "1",
+        "price": null,
+        "price_type": "by_fact",
+        "qty": 2
+      }
+    ],
+    "date_sheet": "- 21.09.2025",
+    "phone": "+78887776655",
+    "username": null,
+    "name": "Vladislav",
+    "chat_id": 5104796809,
+    "source": "telegram"
+  }
+]

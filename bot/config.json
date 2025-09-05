@@ -1,0 +1,12 @@
+{
+  "token": "7273792306:AAGXZ6PPu6Yt5-BjkuNf0Gypxu0i1QNFIks",
+  "excel_path": "bot/data/products.xlsx",
+  "storage_path": "bot/data/orders.json",
+  "counter_path": "bot/data/booking_counter.json",
+  "owner_chat_ids": [123456789],
+  "notifications_enabled": true,
+  "timezone": "Europe/Moscow",
+  "admin_notify_outdated_on_startup": true,
+  "admin_notify_no_dates": true,
+  "greeting_text": "Здравствуйте! Я помогу оформить заказ на икру и рыбу."
+}
